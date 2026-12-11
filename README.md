@@ -1,5 +1,8 @@
 # archive.aryanbatras.com
 
+Live at <https://archive.aryanbatras.com>. Source:
+<https://github.com/aryanbatras/archive>.
+
 Static directory for retired projects. Each project loads in a single iframe,
 only when chosen, so a heavy old build never touches the main site or any other
 archive entry.
